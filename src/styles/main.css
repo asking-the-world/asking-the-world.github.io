@@ -113,7 +113,15 @@ h1 { margin: 0; font-weight: 650; }
 .authors sup, .affiliations sup { font-size: .65em; line-height: 0; margin-left: .125rem; }
 .affiliations { margin-top: .875rem; color: var(--color-muted); font-size: .875rem; }
 .author-notes { gap: .375rem 1rem; margin-top: .5rem; color: var(--color-muted); font-size: .75rem; }
-.project-links { display: flex; flex-wrap: wrap; justify-content: center; gap: .75rem; margin-top: 2rem; }
+.conference-venue {
+  margin: 1.5rem 0 0;
+  color: var(--color-blue);
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.4;
+  text-wrap: balance;
+}
+.project-links { display: flex; flex-wrap: wrap; justify-content: center; gap: .75rem; margin-top: 1.5rem; }
 .project-link {
   display: inline-flex;
   align-items: center;
@@ -192,6 +200,7 @@ table u { text-underline-offset: .2em; }
   .header-nav { gap: .875rem; font-size: .6875rem; }
 }
 @media (max-width: 389px) {
+  .conference-venue { font-size: .9375rem; }
   .wordmark { font-size: .875rem; gap: .375rem; }
   .wordmark-logo { width: 1.5rem; height: 1.5rem; }
   .header-nav { gap: .625rem; font-size: .625rem; }
